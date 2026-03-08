@@ -1,0 +1,70 @@
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(120deg,#4facfe,#00f2fe);
+color:white;
+text-align:center;
+}
+
+header{
+background:#222;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin:10px;
+text-decoration:none;
+font-weight:bold;
+}
+
+section{
+padding:50px;
+}
+
+.profile{
+width:200px;
+border-radius:30%;
+margin-bottom:10px;
+border:3px solid white;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+ul li{
+background:rgba(255,255,255,0.2);
+margin:10px auto;
+padding:10px;
+width:200px;
+border-radius:8px;
+}
+
+.card{
+background:rgba(0,0,0,0.3);
+padding:20px;
+margin:20px auto;
+width:60%;
+border-radius:10px;
+}
+
+button{
+padding:10px 20px;
+border:none;
+background:orange;
+color:white;
+font-size:16px;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:darkorange;
+}
+
+footer{
+background:#111;
+padding:10px;
+}
